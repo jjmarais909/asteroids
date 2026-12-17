@@ -5,6 +5,7 @@ from constants import SCREEN_HEIGHT, SCREEN_WIDTH
 from logger import log_state
 
 
+
 def main():
     player_character = Player(SCREEN_WIDTH / 2, SCREEN_HEIGHT / 2)
     pygame.init()
