@@ -8,6 +8,7 @@ from constants import SCREEN_HEIGHT, SCREEN_WIDTH
 from logger import log_event, log_state
 from player import Player
 
+
 def main():
     updatable = pygame.sprite.Group()
     drawable = pygame.sprite.Group()
