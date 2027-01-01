@@ -8,6 +8,7 @@ LINE_WIDTH = 2
 # used to determine the player's turn rate
 PLAYER_TURN_SPEED = 300
 PLAYER_SPEED = 200
+PLAYER_SHOOT_COOLDOWN_SECONDS = 0.3
 
 # asteroid data
 ASTEROID_MIN_RADIUS = 20
